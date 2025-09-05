@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <a href="#" class="logo"><span>Althea</span></a>
+
+    <nav class="nav-links">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <i class="fa-solid fa-bars" id="menu-icon"></i>
+    <button class="visit-btn">Visit Github</button>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="about-container">
+      <img src="c:\Users\user\Downloads\img1.jfif" alt="Althea's Photo">
+      <div class="info-box">
+        <div class="text">
+          <h3>Hi, I'm</h3>
+          <h1>Althea</h1>
+          <span>Student From ALC</span>
+        </div>
+        <div class="btn-group">
+          <div class="btn">Download VS CODE</div>
+          <div class="btm">Contact</div>
+        </div>
+        <div class="socials">
+          <i class="fa-brands fa-github"></i>
+          <i class="fa-brands fa-linkedin"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-container">
+      <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" />
+        <h3>HTML</h3>
+        <p>Structure web pages using semantic markup and modern HTML5 standards.</p>
+      </div>
+      <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" />
+        <h3>CSS</h3>
+        <p>Style websites with responsive design, animations, and modern layouts.</p>
+      </div>
+      <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" />
+        <h3>Node.js</h3>
+        <p>Build server-side applications and APIs using JavaScript and Node.js.</p>
+      </div>
+      <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" />
+        <h3>React</h3>
+        <p>Create dynamic user interfaces with reusable components and hooks.</p>
+      </div>
+    </div>
+  </section>
+  
+<!-- Projects Section -->
+<section id="projects" class="projects-section">
+  <h2 class="section-title">My Projects</h2>
+  <p class="section-subtitle">A showcase of websites and apps I have built over the years</p>
+
+  <div class="projects-grid">
+    <!-- HTML Project -->
+    <div class="project-card">
+      <img src="c:\Users\user\Downloads\html1.png" alt="HTML Portfolio Project" />
+      <h3>Personal Portfolio Website</h3>
+      <p>A responsive portfolio website built with pure HTML and semantic tags to showcase my skills and work.</p>
+      <a href="#" class="project-link" target="_blank" rel="noopener">View Project</a>
+    </div>
+
+    <!-- CSS Project -->
+    <div class="project-card">
+      <img src="c:\Users\user\Downloads\css2.jpg" alt="CSS Landing Page Project" />
+      <h3>Product Landing Page</h3>
+      <p>A modern and stylish landing page designed using CSS Grid and Flexbox for a fictional tech product.</p>
+      <a href="#" class="project-link" target="_blank" rel="noopener">View Project</a>
+    </div>
+
+    <!-- Node.js Project -->
+    <div class="project-card">
+      <img src="c:\Users\user\Downloads\node3.png" alt="Node API Project" />
+      <h3>RESTful API for Task Manager</h3>
+      <p>Built a RESTful API with Node.js and Express to manage tasks with user authentication and data storage.</p>
+      <a href="#" class="project-link" target="_blank" rel="noopener">View Project</a>
+    </div>
+
+    <!-- React Project -->
+    <div class="project-card">
+      <img src="c:\Users\user\Downloads\react 4.png" alt="React Dashboard Project" />
+      <h3>Admin Dashboard</h3>
+      <p>A dynamic admin dashboard created with React and Redux, featuring charts and real-time data updates.</p>
+      <a href="#" class="project-link" target="_blank" rel="noopener">View Project</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2 class="section-title">Get in Touch</h2>
+  <p class="contact-description">Feel free to reach out for collaborations or just a friendly hello 👋</p>
+  
+  <form class="contact-form" action="mailto:your-email@example.com" method="POST" enctype="text/plain">
+    <input type="text" name="name" placeholder="Your Name" required />
+    <input type="email" name="email" placeholder="Your Email" required />
+    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+
+  <div class="contact-socials">
+    <a href="https://github.com/yourusername" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+    <a href="https://linkedin.com/in/yourusername" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+    <a href="mailto:your-email@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+  </div>
+</section>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
